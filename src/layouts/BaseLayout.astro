@@ -1,0 +1,93 @@
+---
+import "../styles/tokens.css";
+import "../styles/components.css";
+import NavBar from "../components/NavBar.astro";
+import MobileTabBar from "../components/MobileTabBar.astro";
+import type { PageKey, SiteDictionary } from "../i18n/types";
+import { getAlternateRoute, getRoute } from "../i18n/routes";
+
+interface Props {
+  dict: SiteDictionary;
+  page: PageKey;
+}
+
+const { dict, page } = Astro.props;
+const seo = dict.seo[page];
+const esHref = page === "notFound" ? "/" : getRoute("es", page);
+const enHref = page === "notFound" ? "/en/" : getRoute("en", page);
+const alternateHref = getAlternateRoute(dict.locale, page);
+const year = new Date().getFullYear();
+const disclaimer =
+  page === "publications" ? dict.footer.disclaimerPublications : dict.footer.disclaimer;
+---
+
+<!doctype html>
+<html lang={dict.htmlLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{seo.title}</title>
+    <meta name="description" content={seo.description} />
+    <meta name="author" content={dict.doctorName} />
+    <meta property="og:title" content={seo.title} />
+    <meta property="og:description" content={seo.description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={dict.locale === "es" ? "es_MX" : "en_US"} />
+    <link rel="alternate" hreflang="es" href={esHref} />
+    <link rel="alternate" hreflang="en" href={enHref} />
+    <link rel="alternate" hreflang="x-default" href={esHref} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{dict.skipToContent}</a>
+
+    <NavBar dict={dict} page={page} alternateHref={alternateHref} />
+
+    <main id="main-content" class="page-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="prose-stack" style="gap: 8px;">
+            <strong style="font-size: var(--text-headline); color: var(--label);">
+              {dict.doctorName}
+            </strong>
+            <span style="font-size: var(--text-footnote); color: var(--accent-text); font-weight: 600;">
+              {dict.specialtyShort}
+            </span>
+            <p style="font-size: var(--text-subhead); color: var(--label-2); max-width: 38ch; line-height: 1.55;">
+              {dict.footer.bio}
+            </p>
+          </div>
+
+          <div>
+            <h2 class="footer-title">{dict.footer.navTitle}</h2>
+            <nav class="footer-links" aria-label={dict.footer.navTitle}>
+              <a href={getRoute(dict.locale, "home")}>{dict.nav.home}</a>
+              <a href={getRoute(dict.locale, "background")}>{dict.nav.background}</a>
+              <a href={getRoute(dict.locale, "publications")}>{dict.nav.publications}</a>
+              <a href={getRoute(dict.locale, "contact")}>{dict.nav.contact}</a>
+            </nav>
+          </div>
+
+          <div>
+            <h2 class="footer-title">{dict.footer.credentialsTitle}</h2>
+            <ul class="footer-links">
+              {dict.footer.credentials.map((cred) => (
+                <li>{cred}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; {year} {dict.footer.rights}</p>
+          <p>{disclaimer}</p>
+        </div>
+      </div>
+    </footer>
+
+    <MobileTabBar dict={dict} page={page} />
+  </body>
+</html>

@@ -1,0 +1,58 @@
+---
+import type { PageKey, SiteDictionary } from "../i18n/types";
+import { getRoute } from "../i18n/routes";
+
+interface Props {
+  dict: SiteDictionary;
+  page: PageKey;
+  alternateHref: string;
+}
+
+const { dict, page, alternateHref } = Astro.props;
+const homeHref = getRoute(dict.locale, "home");
+const esHref = dict.locale === "es" ? "#" : alternateHref;
+const enHref = dict.locale === "en" ? "#" : alternateHref;
+
+const navItems: Array<{ key: Exclude<PageKey, "notFound">; label: string }> = [
+  { key: "home", label: dict.nav.home },
+  { key: "background", label: dict.nav.background },
+  { key: "publications", label: dict.nav.publications },
+  { key: "contact", label: dict.nav.contact },
+];
+---
+
+<header class="nav-shell">
+  <nav class="nav-bar" aria-label={dict.nav.ariaLabel}>
+    <a href={homeHref} class="nav-brand">
+      <span class="nav-brand__name">{dict.doctorName}</span>
+      <span class="nav-brand__role">{dict.specialtyShort}</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      {navItems.map((item) => (
+        <li>
+          <a
+            href={getRoute(dict.locale, item.key)}
+            class="nav-link"
+            aria-current={page === item.key ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="segmented" role="group" aria-label={dict.nav.langSwitchLabel}>
+      {dict.locale === "es" ? (
+        <span class="segmented__item" aria-current="true">ES</span>
+      ) : (
+        <a href={esHref} class="segmented__item" hreflang="es" lang="es">ES</a>
+      )}
+      {dict.locale === "en" ? (
+        <span class="segmented__item" aria-current="true">EN</span>
+      ) : (
+        <a href={enHref} class="segmented__item" hreflang="en" lang="en">EN</a>
+      )}
+    </div>
+  </nav>
+</header>

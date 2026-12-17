@@ -1,0 +1,22 @@
+{
+  "name": "prueba-web-diana",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview:local": "astro preview",
+    "typecheck": "astro check || tsc --noEmit",
+    "deploy": "cf deploy ./dist",
+    "deploy:dry-run": "cf deploy ./dist --dry-run",
+    "preview": "cf previews deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "^1.1.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "astro": "^7.5.2"
+  }
+}

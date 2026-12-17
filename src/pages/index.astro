@@ -1,0 +1,9 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HomeView from "../components/HomeView.astro";
+import { es } from "../i18n/es";
+---
+
+<BaseLayout dict={es} page="home">
+  <HomeView dict={es} />
+</BaseLayout>

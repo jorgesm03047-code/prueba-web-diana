@@ -1,0 +1,9 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactView from "../components/ContactView.astro";
+import { es } from "../i18n/es";
+---
+
+<BaseLayout dict={es} page="contact">
+  <ContactView dict={es} />
+</BaseLayout>

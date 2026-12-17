@@ -1,0 +1,177 @@
+---
+import type { SiteDictionary } from "../i18n/types";
+import { getRoute } from "../i18n/routes";
+
+interface Props {
+  dict: SiteDictionary;
+}
+
+const { dict } = Astro.props;
+const b = dict.background;
+---
+
+<div class="container">
+  <!-- Page Header -->
+  <header class="page-header">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href={getRoute(dict.locale, "home")}>{dict.nav.home}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{b.breadcrumbCurrent}</span>
+    </nav>
+    <h1 class="page-title">{b.title}</h1>
+    <p class="lead page-header__desc">{b.description}</p>
+  </header>
+
+  <!-- Chronological Timeline -->
+  <section class="section">
+    <div class="section-header">
+      <p class="eyebrow">{b.timelineKicker}</p>
+      <h2 class="section-heading">{b.timelineTitle}</h2>
+      <p class="lead">{b.timelineDesc}</p>
+    </div>
+
+    <div class="timeline">
+      {b.timeline.map((entry) => (
+        <article class="timeline-card">
+          <div class="timeline-card__top">
+            <span class="period-tag">{entry.period}</span>
+            {entry.status && (
+              <span class="status-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                {entry.status}
+              </span>
+            )}
+          </div>
+
+          <h3 class="timeline-card__title">{entry.title}</h3>
+          <p class="lead">{entry.description}</p>
+
+          <div class="timeline-meta">
+            {entry.hospitalLabel && entry.hospitalValue && (
+              <p><strong>{entry.hospitalLabel}:</strong> {entry.hospitalValue}</p>
+            )}
+            <p><strong>{entry.universityLabel}:</strong> {entry.universityValue}</p>
+          </div>
+
+          {entry.credentials && entry.credentials.length > 0 && (
+            <div class="credential-chips">
+              {entry.credentials.map((cred) => (
+                <span class="credential-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                  {cred}
+                </span>
+              ))}
+            </div>
+          )}
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- Reference Institutions -->
+  <section class="section">
+    <div class="section-header">
+      <p class="eyebrow">{b.institutionsKicker}</p>
+      <h2 class="section-heading">{b.institutionsTitle}</h2>
+      <p class="lead">{b.institutionsDesc}</p>
+    </div>
+
+    <div class="cards-grid-3">
+      {b.institutions.map((inst) => (
+        <article class="institution-card">
+          <div class="institution-logo-well">
+            <img src={inst.logo} alt={inst.logoAlt} width="52" height="52" loading="lazy" decoding="async" />
+          </div>
+          <div>
+            <p class="institution-card__acronym">{inst.acronym}</p>
+            <h3 class="institution-card__name">{inst.name}</h3>
+          </div>
+          <p class="institution-card__text">{inst.text}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- Continuing Education & Languages -->
+  <section class="section">
+    <div class="split-grid">
+      <div class="prose-stack">
+        <div>
+          <p class="eyebrow">{b.languagesKicker}</p>
+          <h2 class="section-heading">{b.languagesTitle}</h2>
+        </div>
+        <p class="lead">{b.languagesP1}</p>
+        <p class="lead">{b.languagesP2}</p>
+      </div>
+
+      <div class="grouped-list">
+        {b.competencies.map((comp) => (
+          <div class="grouped-row">
+            <div class="icon-badge">
+              {comp.icon === "globe" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M2 12h20" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z" />
+                </svg>
+              )}
+              {comp.icon === "book" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              )}
+              {comp.icon === "shield" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              )}
+            </div>
+            <div class="grouped-row__content">
+              <h3 class="grouped-row__title">{comp.title}</h3>
+              <p class="grouped-row__desc">{comp.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SEP Verification -->
+  <section class="section">
+    <div class="section-header">
+      <p class="eyebrow">{b.sepKicker}</p>
+      <h2 class="section-heading">{b.sepTitle}</h2>
+      <p class="lead">{b.sepDesc}</p>
+    </div>
+
+    <div class="sep-card">
+      <img
+        src="/assets/cedulas-sep.png"
+        alt={b.sepImgAlt}
+        class="sep-card__img"
+        loading="lazy"
+        decoding="async"
+      />
+      <a
+        href="https://cedulaprofesional.sep.gob.mx/cedula/presidencia/indexAvanzada.action"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--prominent"
+      >
+        {b.sepCta}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+          <polyline points="15 3 21 3 21 9" />
+          <line x1="10" y1="14" x2="21" y2="3" />
+        </svg>
+      </a>
+    </div>
+  </section>
+</div>

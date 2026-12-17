@@ -1,0 +1,170 @@
+/*
+ * Apple HIG–aligned semantic design tokens
+ * Portal Profesional — Dra. Diana Santos Márquez
+ * Light and Dark appearances follow system prefers-color-scheme automatically
+ * (dark-mode.md › Best practices).
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Semantic surfaces (color.md › System colors) */
+  --bg: #ffffff;
+  --bg-2: #f2f2f7;
+  --bg-grouped: #f2f2f7;
+  --bg-cell: #ffffff;
+  --bg-elevated: #ffffff;
+
+  /* Semantic text & separators (all text pairs >= 4.5:1) */
+  --label: #000000;
+  --label-2: rgba(60, 60, 67, 0.73);
+  --label-3: rgba(60, 60, 67, 0.52);
+  --placeholder: rgba(60, 60, 67, 0.76);
+  --separator: rgba(60, 60, 67, 0.2);
+  --separator-strong: rgba(60, 60, 67, 0.34);
+
+  /* Fills & controls */
+  --fill: rgba(120, 120, 128, 0.16);
+  --fill-2: rgba(120, 120, 128, 0.1);
+  --segment-selected: #ffffff;
+  --segment-track: rgba(118, 118, 128, 0.12);
+
+  /* Clinical brand accent — Deep Clinical Teal */
+  --accent: #0a6a72;
+  --accent-fill: #0a6a72;        /* Prominent button bg w/ #fff text (>= 4.5:1) */
+  --accent-fill-hover: #08565d;
+  --accent-text: #085a61;        /* Link & accent text on light cells (>= 4.5:1) */
+  --accent-soft: rgba(10, 106, 114, 0.1);
+
+  /* Status signal — Verified certification (always paired with text + icon) */
+  --status-verified: #1b6e36;
+  --status-verified-bg: rgba(27, 110, 54, 0.1);
+
+  /* Liquid Glass — Functional floating navigation layer ONLY (liquid-glass.md) */
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-outline: rgba(0, 0, 0, 0.08);
+  --glass-shadow: 0 8px 28px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+
+  /* Subtle elevation for content cards (no heavy shadows) */
+  --card-border: rgba(60, 60, 67, 0.1);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+
+  /* Radii (concentric nesting: 22px outer / 14px inner / 10px controls) */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Typography — System font stacks (typography.md › Using system fonts) */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* iOS Dynamic Type scale in rem (root 16px) */
+  --text-large-title: 2.125rem;   /* 34pt */
+  --text-title-1: 1.75rem;        /* 28pt */
+  --text-title-2: 1.375rem;       /* 22pt */
+  --text-title-3: 1.25rem;        /* 20pt */
+  --text-headline: 1.0625rem;     /* 17pt */
+  --text-body: 1.0625rem;         /* 17pt */
+  --text-callout: 1rem;           /* 16pt */
+  --text-subhead: 0.9375rem;      /* 15pt */
+  --text-footnote: 0.8125rem;     /* 13pt */
+  --text-caption-1: 0.75rem;      /* 12pt */
+  --text-caption-2: 0.6875rem;    /* 11pt */
+
+  /* Motion (short, purposeful, cancellable) */
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-base: 0.32s;
+  --dur-fast: 0.16s;
+
+  /* Layout */
+  --container-max: 1040px;
+  --nav-height: 60px;
+  --tabbar-height: 68px;
+}
+
+/* Automatic Dark Mode (prefers-color-scheme) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --bg-2: #1c1c1e;
+    --bg-grouped: #000000;
+    --bg-cell: #1c1c1e;
+    --bg-elevated: #2c2c2e;
+
+    --label: #ffffff;
+    --label-2: rgba(235, 235, 245, 0.68);
+    --label-3: rgba(235, 235, 245, 0.48);
+    --placeholder: rgba(235, 235, 245, 0.65);
+    --separator: rgba(84, 84, 88, 0.55);
+    --separator-strong: rgba(110, 110, 118, 0.72);
+
+    --fill: rgba(120, 120, 128, 0.34);
+    --fill-2: rgba(120, 120, 128, 0.22);
+    --segment-selected: #48484a;
+    --segment-track: rgba(118, 118, 128, 0.26);
+
+    --accent: #4dd0da;
+    --accent-fill: #0d7a83;       /* Prominent button bg w/ #fff text (>= 4.5:1) */
+    --accent-fill-hover: #108f99;
+    --accent-text: #56d4de;       /* Link & accent text on dark cells (>= 4.5:1) */
+    --accent-soft: rgba(77, 208, 218, 0.16);
+
+    --status-verified: #30d158;
+    --status-verified-bg: rgba(48, 209, 88, 0.16);
+
+    --glass-bg: rgba(28, 28, 30, 0.74);
+    --glass-border: rgba(255, 255, 255, 0.14);
+    --glass-outline: rgba(255, 255, 255, 0.08);
+    --glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+
+    --card-border: rgba(255, 255, 255, 0.08);
+    --card-shadow: none;
+  }
+}
+
+/* Accessibility: Reduce Transparency fallback (liquid-glass.md) */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass-bg: #ffffff;
+    --glass-border: rgba(60, 60, 67, 0.28);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --glass-bg: #1c1c1e;
+      --glass-border: rgba(255, 255, 255, 0.24);
+    }
+  }
+}
+
+/* Accessibility: Increase Contrast (accessibility.md) */
+@media (prefers-contrast: more) {
+  :root {
+    --label-2: #1c1c1e;
+    --separator: rgba(0, 0, 0, 0.45);
+    --card-border: rgba(0, 0, 0, 0.35);
+    --accent-text: #064449;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --label-2: #f2f2f7;
+      --separator: rgba(255, 255, 255, 0.45);
+      --card-border: rgba(255, 255, 255, 0.35);
+      --accent-text: #7ee8f0;
+    }
+  }
+}

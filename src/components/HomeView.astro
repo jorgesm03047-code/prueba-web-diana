@@ -1,0 +1,170 @@
+---
+import type { SiteDictionary } from "../i18n/types";
+import { getRoute } from "../i18n/routes";
+import CredentialDossier from "./CredentialDossier.astro";
+
+interface Props {
+  dict: SiteDictionary;
+}
+
+const { dict } = Astro.props;
+const h = dict.home;
+---
+
+<div class="container">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow">{h.kicker}</p>
+          <h1 class="display-title">{dict.doctorName}</h1>
+        </div>
+
+        <p class="hero-subtitle">
+          {h.subtitleBeforeBuap}<strong>{h.buap}</strong>{h.subtitleBetweenBuapCmno}<strong>{h.cmno}</strong>{h.subtitleBetweenCmnoUdg}<strong>{h.udg}</strong>{h.subtitleAfterUdg}
+        </p>
+
+        <div class="btn-group">
+          <a href={getRoute(dict.locale, "contact")} class="btn btn--prominent">
+            {h.primaryCta}
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+          <a href={getRoute(dict.locale, "background")} class="btn btn--tinted">
+            {h.secondaryCta}
+          </a>
+        </div>
+      </div>
+
+      <div class="portrait-frame">
+        <img
+          src="/assets/foto-dra.jpeg"
+          alt={h.portraitAlt}
+          class="portrait-frame__img"
+          width="680"
+          height="850"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+    </div>
+
+    <!-- Signature Element: Verified Clinical Dossier -->
+    <CredentialDossier dict={dict} />
+  </section>
+
+  <!-- Key Metrics Strip -->
+  <section class="section" aria-label={h.statsAria}>
+    <div class="metrics-strip">
+      {h.stats.map((stat) => (
+        <div class="metric-cell">
+          <span class="metric-cell__value">{stat.value}</span>
+          <span class="metric-cell__label">{stat.label}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Portal Sections Preview -->
+  <section class="section">
+    <div class="section-header">
+      <p class="eyebrow">{h.portalKicker}</p>
+      <h2 class="section-heading">{h.portalTitle}</h2>
+      <p class="lead">{h.portalDesc}</p>
+    </div>
+
+    <div class="cards-grid-2">
+      {h.previewCards.map((card) => (
+        <a href={getRoute(dict.locale, card.key)} class="nav-card">
+          <div class="icon-badge">
+            {card.key === "background" ? (
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c0 1.2 2.7 3 6 3s6-1.8 6-3v-5" />
+              </svg>
+            ) : (
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            )}
+          </div>
+          <h3 class="nav-card__title">{card.title}</h3>
+          <p class="nav-card__text">{card.text}</p>
+          <span class="nav-card__cta">
+            {card.cta}
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Care Philosophy -->
+  <section class="section">
+    <div class="split-grid">
+      <div class="prose-stack">
+        <div>
+          <p class="eyebrow">{h.philosophyKicker}</p>
+          <h2 class="section-heading">{h.philosophyTitle}</h2>
+        </div>
+        <p class="lead">{h.philosophyP1}</p>
+        <p class="lead">{h.philosophyP2}</p>
+      </div>
+
+      <div class="grouped-list">
+        {h.pillars.map((pillar) => (
+          <div class="grouped-row">
+            <div class="icon-badge">
+              {pillar.icon === "shield" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              )}
+              {pillar.icon === "users" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              )}
+              {pillar.icon === "heart" && (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+              )}
+            </div>
+            <div class="grouped-row__content">
+              <h3 class="grouped-row__title">{pillar.title}</h3>
+              <p class="grouped-row__desc">{pillar.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section">
+    <div class="cta-card">
+      <div class="cta-card__copy">
+        <h2 class="section-heading">{h.ctaTitle}</h2>
+        <p class="lead">{h.ctaText}</p>
+      </div>
+      <a href={getRoute(dict.locale, "contact")} class="btn btn--prominent">
+        {h.ctaButton}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12" />
+          <polyline points="12 5 19 12 12 19" />
+        </svg>
+      </a>
+    </div>
+  </section>
+</div>

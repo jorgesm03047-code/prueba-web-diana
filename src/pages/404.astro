@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { es } from "../i18n/es";
+import { getRoute } from "../i18n/routes";
+---
+
+<BaseLayout dict={es} page="notFound">
+  <div class="container">
+    <section class="notfound-wrap">
+      <div class="surface-card notfound-card">
+        <div class="notfound-code" aria-hidden="true">404</div>
+        <h1 class="page-title">{es.notFound.title}</h1>
+        <p class="lead">{es.notFound.description}</p>
+        <div class="btn-group" style="justify-content: center; margin-top: var(--space-2);">
+          <a href={getRoute("es", "home")} class="btn btn--prominent">{es.notFound.homeCta} (ES)</a>
+          <a href={getRoute("en", "home")} class="btn btn--tinted">Return Home (EN)</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

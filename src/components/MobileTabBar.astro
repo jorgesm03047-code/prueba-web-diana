@@ -1,0 +1,63 @@
+---
+import type { PageKey, SiteDictionary } from "../i18n/types";
+import { getRoute } from "../i18n/routes";
+
+interface Props {
+  dict: SiteDictionary;
+  page: PageKey;
+}
+
+const { dict, page } = Astro.props;
+---
+
+<nav class="tabbar-shell" aria-label={dict.nav.ariaLabel}>
+  <div class="tabbar">
+    <a
+      href={getRoute(dict.locale, "home")}
+      class="tabbar__item"
+      aria-current={page === "home" ? "page" : undefined}
+    >
+      <svg class="tabbar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5" />
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+      </svg>
+      <span>{dict.nav.home}</span>
+    </a>
+
+    <a
+      href={getRoute(dict.locale, "background")}
+      class="tabbar__item"
+      aria-current={page === "background" ? "page" : undefined}
+    >
+      <svg class="tabbar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+        <path d="M6 12v5c0 1.2 2.7 3 6 3s6-1.8 6-3v-5" />
+      </svg>
+      <span>{dict.nav.background}</span>
+    </a>
+
+    <a
+      href={getRoute(dict.locale, "publications")}
+      class="tabbar__item"
+      aria-current={page === "publications" ? "page" : undefined}
+    >
+      <svg class="tabbar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+      </svg>
+      <span>{dict.nav.publications}</span>
+    </a>
+
+    <a
+      href={getRoute(dict.locale, "contact")}
+      class="tabbar__item"
+      aria-current={page === "contact" ? "page" : undefined}
+    >
+      <svg class="tabbar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+      </svg>
+      <span>{dict.nav.contact}</span>
+    </a>
+  </div>
+</nav>

@@ -2,7 +2,6 @@
 import "../styles/tokens.css";
 import "../styles/components.css";
 import NavBar from "../components/NavBar.astro";
-import MobileTabBar from "../components/MobileTabBar.astro";
 import type { PageKey, SiteDictionary } from "../i18n/types";
 import { getAlternateRoute, getRoute } from "../i18n/routes";
 
@@ -87,7 +86,5 @@ const disclaimer =
         </div>
       </div>
     </footer>
-
-    <MobileTabBar dict={dict} page={page} />
   </body>
 </html>

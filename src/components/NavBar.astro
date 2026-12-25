@@ -21,7 +21,7 @@ const navItems: Array<{ key: Exclude<PageKey, "notFound">; label: string }> = [
 ];
 ---
 
-<header class="nav-shell">
+<header class="site-header">
   <nav class="nav-bar" aria-label={dict.nav.ariaLabel}>
     <a href={homeHref} class="nav-brand">
       <span class="nav-brand__name">{dict.doctorName}</span>
@@ -42,16 +42,17 @@ const navItems: Array<{ key: Exclude<PageKey, "notFound">; label: string }> = [
       ))}
     </ul>
 
-    <div class="segmented" role="group" aria-label={dict.nav.langSwitchLabel}>
+    <div class="lang-switch" role="group" aria-label={dict.nav.langSwitchLabel}>
       {dict.locale === "es" ? (
-        <span class="segmented__item" aria-current="true">ES</span>
+        <span class="lang-switch__item" aria-current="true">ES</span>
       ) : (
-        <a href={esHref} class="segmented__item" hreflang="es" lang="es">ES</a>
+        <a href={esHref} class="lang-switch__item" hreflang="es" lang="es">ES</a>
       )}
+      <span class="lang-switch__sep" aria-hidden="true">/</span>
       {dict.locale === "en" ? (
-        <span class="segmented__item" aria-current="true">EN</span>
+        <span class="lang-switch__item" aria-current="true">EN</span>
       ) : (
-        <a href={enHref} class="segmented__item" hreflang="en" lang="en">EN</a>
+        <a href={enHref} class="lang-switch__item" hreflang="en" lang="en">EN</a>
       )}
     </div>
   </nav>

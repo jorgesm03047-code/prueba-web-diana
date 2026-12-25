@@ -43,7 +43,7 @@ export const en: SiteDictionary = {
     },
   },
   dossier: {
-    title: "Verified Professional Credentials · SEP Mexico",
+    title: "Professional Licenses · SEP Mexico",
     verifiedBadge: "Mexican Board of Pediatrics · 2023–2028",
     generalLabel: "Medical License (General)",
     generalCode: "12063971",
@@ -68,8 +68,8 @@ export const en: SiteDictionary = {
     udg: "University of Guadalajara",
     subtitleAfterUdg: ".",
     portraitAlt: "Dr. Diana Santos Márquez — Pediatrician and Pediatric Oncologist",
-    primaryCta: "Professional Contact",
-    secondaryCta: "Explore Background",
+    primaryCta: "Professional contact",
+    secondaryCta: "Academic background",
     portalTitle: "A Comprehensive Professional Portal",
     portalDesc:
       "From academic training to peer-reviewed scientific publications, every section is designed to provide trustworthy information for medical colleagues and families.",
@@ -87,11 +87,11 @@ export const en: SiteDictionary = {
         cta: "View Publications",
       },
     ],
-    philosophyTitle: "Commitment to Children's Health",
+    philosophyTitle: "Clinical approach",
     philosophyP1:
-      "Pediatric medicine — and pediatric oncology in particular — demands not only rigorous clinical expertise, but also deep human sensitivity. Every child is a unique patient who deserves comprehensive, ethical care grounded in the best available evidence.",
+      "Caring for a child with cancer requires clinical rigor, sound ethical judgment, and close support for the family. Every diagnosis calls for an individualized plan grounded in current evidence.",
     philosophyP2:
-      "My practice is built on interdisciplinary collaboration, transparent communication with families, and ongoing engagement with advances in pediatric oncology.",
+      "My practice centers on coordinated multidisciplinary care, clear communication with parents and caregivers, and continuous engagement with advances in pediatric oncology.",
     pillars: [
       {
         title: "Ethics & Scientific Rigor",
@@ -116,9 +116,9 @@ export const en: SiteDictionary = {
     title: "Academic Background & Hospital Training",
     description:
       "Over thirteen years of continuous medical training at national reference institutions, focused on high-complexity pediatric care and childhood oncology.",
-    timelineTitle: "Chronological Overview",
+    timelineTitle: "Academic training",
     timelineDesc:
-      "Each stage has served as a foundational step toward an ethical, comprehensive medical practice dedicated to children's health.",
+      "University and hospital training across general medicine, pediatrics, and pediatric oncology.",
     timeline: [
       {
         period: "2023 – 2025",
@@ -159,9 +159,9 @@ export const en: SiteDictionary = {
         credentials: ["General Medical License (SEP): 12063971"],
       },
     ],
-    institutionsTitle: "National Reference Institutions",
+    institutionsTitle: "Training institutions",
     institutionsDesc:
-      "Each of these institutions is nationally recognized for academic excellence and its contribution to advancing medicine in Mexico.",
+      "Universities and tertiary-care hospital where I completed my medical and postgraduate training.",
     institutions: [
       {
         logo: "/assets/logo-buap.png",
@@ -185,11 +185,11 @@ export const en: SiteDictionary = {
         text: "Mexico's second-largest public university. Its University Center for Health Sciences (CUCS) is a national benchmark in training medical specialists and subspecialists, with CONACYT-recognized programs and high scientific output.",
       },
     ],
-    languagesTitle: "Continuing Education & Languages",
+    languagesTitle: "Continuing education & languages",
     languagesP1:
-      "Modern medicine demands ongoing education and direct access to international scientific literature. Dr. Santos Márquez complements her clinical training with advanced language proficiency and continuous updates in pediatric oncology.",
+      "Oncology practice requires direct access to international scientific literature and ongoing updates in current clinical protocols.",
     languagesP2:
-      "Advanced English proficiency (C1) supports clear communication with international families and enables active participation in international medical congresses, forums, and collaborative networks.",
+      "Advanced English proficiency (C1) supports clear communication with international families and active participation in medical congresses and collaborative networks.",
     competencies: [
       {
         title: "English — C1 Proficiency",
@@ -247,9 +247,9 @@ export const en: SiteDictionary = {
     title: "Institutional Contact & Referrals",
     description:
       "Dedicated channel for referring physicians, hospital institutions, and academic collaborations. This portal is not a public appointment scheduling system.",
-    infoTitle: "Liaison Information",
+    infoTitle: "Liaison information",
     infoIntro:
-      "This portal facilitates professional communication between physicians and Dr. Santos Márquez for academic collaboration or clinical liaison. Public appointment booking and emergency care are not provided through this site.",
+      "Channel for referring physicians, hospital institutions, and academic projects. Public appointment booking and emergency care are not provided through this site.",
     items: [
       {
         label: "Institutional Practice",
@@ -292,7 +292,7 @@ export const en: SiteDictionary = {
     alsoVisit: "You can also visit:",
   },
   footer: {
-    bio: "High-credibility professional portal focused on clinical liaison and scientific outreach in pediatric oncology.",
+    bio: "Pediatrician and Pediatric Oncologist. Clinical liaison, academic collaboration, and research in childhood oncology.",
     navTitle: "Navigation",
     credentialsTitle: "Credentials",
     credentials: [

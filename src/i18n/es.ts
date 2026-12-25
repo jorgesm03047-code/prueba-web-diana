@@ -43,7 +43,7 @@ export const es: SiteDictionary = {
     },
   },
   dossier: {
-    title: "Expediente Profesional Verificado · SEP",
+    title: "Cédulas Profesionales · SEP",
     verifiedBadge: "Consejo Mexicano de Pediatría · 2023–2028",
     generalLabel: "Cédula General",
     generalCode: "12063971",
@@ -68,8 +68,8 @@ export const es: SiteDictionary = {
     udg: "Universidad de Guadalajara",
     subtitleAfterUdg: ".",
     portraitAlt: "Dra. Diana Santos Márquez — Pediatra y Oncóloga Pediátrica",
-    primaryCta: "Contactar Profesionalmente",
-    secondaryCta: "Ver Trayectoria",
+    primaryCta: "Contacto profesional",
+    secondaryCta: "Trayectoria académica",
     portalTitle: "Un Portal Profesional Integral",
     portalDesc:
       "Desde la trayectoria académica hasta las publicaciones científicas, cada sección ha sido diseñada para brindar información confiable a colegas médicos y a padres de familia.",
@@ -87,11 +87,11 @@ export const es: SiteDictionary = {
         cta: "Ver publicaciones",
       },
     ],
-    philosophyTitle: "Compromiso con la Salud Infantil",
+    philosophyTitle: "Enfoque clínico",
     philosophyP1:
-      "La medicina pediátrica, y en particular la oncología infantil, requiere no sólo un sólido conocimiento clínico, sino también una profunda sensibilidad humana. Cada niño es un paciente único que merece un abordaje integral, ético y basado en la mejor evidencia disponible.",
+      "El cuidado de un niño con cáncer exige rigor clínico, criterio ético y un acompañamiento cercano a su familia. Cada diagnóstico requiere una valoración individualizada y sustentada en la evidencia vigente.",
     philosophyP2:
-      "Mi práctica se fundamenta en la colaboración interdisciplinaria, la comunicación transparente con las familias y la actualización continua en los avances de la oncología pediátrica.",
+      "Mi práctica integra el trabajo coordinado con otras especialidades pediátricas, la comunicación clara con padres y cuidadores, y la actualización continua en oncología infantil.",
     pillars: [
       {
         title: "Ética y Rigor Científico",
@@ -116,9 +116,9 @@ export const es: SiteDictionary = {
     title: "Trayectoria Académica y Sedes Hospitalarias",
     description:
       "Más de trece años de formación médica continua en instituciones de referencia nacional, con énfasis en la atención pediátrica de alta complejidad y la oncología infantil.",
-    timelineTitle: "Recorrido Cronológico",
+    timelineTitle: "Recorrido académico",
     timelineDesc:
-      "Cada etapa ha representado un escalón fundamental en la construcción de una práctica médica integral, ética y comprometida con la salud infantil.",
+      "Formación universitaria y hospitalaria en medicina general, pediatría y oncología pediátrica.",
     timeline: [
       {
         period: "2023 – 2025",
@@ -159,9 +159,9 @@ export const es: SiteDictionary = {
         credentials: ["Cédula Profesional General: 12063971"],
       },
     ],
-    institutionsTitle: "Instituciones de Referencia Nacional",
+    institutionsTitle: "Sedes de formación",
     institutionsDesc:
-      "Cada una de estas instituciones es reconocida a nivel nacional por su excelencia académica y su contribución al avance de la medicina en México.",
+      "Universidades y hospital de tercer nivel donde cursé mi formación médica y de posgrado.",
     institutions: [
       {
         logo: "/assets/logo-buap.png",
@@ -185,11 +185,11 @@ export const es: SiteDictionary = {
         text: "Segunda universidad pública más grande de México, su Centro Universitario de Ciencias de la Salud (CUCS) es referente en la formación de especialistas y subespecialistas médicos, con programas reconocidos por CONACYT y altas tasas de producción científica.",
       },
     ],
-    languagesTitle: "Formación Continua e Idiomas",
+    languagesTitle: "Formación continua e idiomas",
     languagesP1:
-      "La medicina moderna exige una actualización constante y la capacidad de acceder a literatura científica internacional. La Dra. Santos Márquez complementa su formación clínica con competencias lingüísticas y actualización permanente en los avances de la oncología pediátrica.",
+      "La práctica oncológica requiere lectura directa de literatura internacional y actualización constante en protocolos clínicos vigentes.",
     languagesP2:
-      "El dominio del idioma inglés a nivel avanzado (C1) facilita una comunicación fluida y efectiva con pacientes internacionales y permite la participación constante en foros, congresos y redes de colaboración médica a nivel internacional.",
+      "El dominio avanzado del inglés (C1) facilita la comunicación con familias internacionales y la participación en congresos y redes de colaboración médica.",
     competencies: [
       {
         title: "Inglés — Nivel C1",
@@ -247,9 +247,9 @@ export const es: SiteDictionary = {
     title: "Contacto Institucional y Referencias",
     description:
       "Canal exclusivo para médicos remitentes, instituciones hospitalarias y colaboraciones académicas. Este portal no funciona como sistema de agendamiento público de citas.",
-    infoTitle: "Información de Enlace",
+    infoTitle: "Información de enlace",
     infoIntro:
-      "Este portal facilita el enlace profesional entre médicos y la Dra. Santos Márquez para fines de colaboración académica o enlace clínico. No se agendan citas masivas ni se ofrece un servicio de urgencias a través de este medio.",
+      "Canal destinado a médicos remitentes, instituciones hospitalarias y proyectos académicos. No funciona como sistema público de citas ni atiende urgencias médicas.",
     items: [
       {
         label: "Práctica Institucional",
@@ -292,7 +292,7 @@ export const es: SiteDictionary = {
     alsoVisit: "También puede visitar:",
   },
   footer: {
-    bio: "Portal profesional de alta credibilidad enfocado en enlace clínico y divulgación científica en oncología pediátrica.",
+    bio: "Pediatra y Oncóloga Pediátrica. Enlace clínico, docencia y divulgación científica en oncología infantil.",
     navTitle: "Navegación",
     credentialsTitle: "Acreditaciones",
     credentials: [

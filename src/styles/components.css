@@ -239,7 +239,7 @@ ul, ol {
   color: var(--separator-strong);
 }
 
-/* ---------- Buttons (buttons.md › Style: 1–2 prominent per view) ---------- */
+/* ---------- Buttons ---------- */
 .btn-group {
   display: flex;
   flex-wrap: wrap;
@@ -254,19 +254,15 @@ ul, ol {
   gap: var(--space-2);
   min-height: 44px;
   padding: 10px 20px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   font-size: var(--text-subhead);
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.005em;
   border: 1px solid transparent;
   cursor: pointer;
   transition: background-color var(--dur-fast) var(--ease-sheet),
-              transform var(--dur-fast) var(--ease-sheet),
-              border-color var(--dur-fast) var(--ease-sheet);
-}
-
-.btn:active {
-  transform: scale(0.98);
+              border-color var(--dur-fast) var(--ease-sheet),
+              color var(--dur-fast) var(--ease-sheet);
 }
 
 .btn--prominent {
@@ -279,12 +275,14 @@ ul, ol {
 }
 
 .btn--tinted {
-  background: var(--accent-soft);
-  color: var(--accent-text);
+  background: transparent;
+  color: var(--label);
+  border-color: var(--separator-strong);
 }
 
 .btn--tinted:hover {
-  background: var(--fill);
+  background: var(--fill-2);
+  border-color: var(--label-2);
 }
 
 .btn--plain {
@@ -334,9 +332,10 @@ ul, ol {
 }
 
 .section-heading {
+  font-family: var(--font-serif);
   font-size: var(--text-title-2);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
   line-height: 1.25;
   color: var(--label);
 }
@@ -779,21 +778,15 @@ ul, ol {
 .pub-card__meta-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+  align-items: baseline;
   gap: var(--space-2);
+  font-size: var(--text-footnote);
+  color: var(--label-2);
 }
 
-.pub-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--accent-soft);
-  color: var(--accent-text);
-  font-size: var(--text-footnote);
+.pub-card__category {
   font-weight: 600;
+  color: var(--accent-text);
 }
 
 .pub-card__title {

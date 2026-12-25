@@ -6,34 +6,34 @@
 :root {
   color-scheme: light dark;
 
-  /* Semantic surfaces (color.md › System colors) */
-  --bg: #ffffff;
-  --bg-2: #f2f2f7;
-  --bg-grouped: #f2f2f7;
+  /* Semantic surfaces — warm paper & ink */
+  --bg: #faf9f6;
+  --bg-2: #f2f0eb;
+  --bg-grouped: #f2f0eb;
   --bg-cell: #ffffff;
   --bg-elevated: #ffffff;
 
   /* Semantic text & separators (all text pairs >= 4.5:1) */
-  --label: #000000;
-  --label-2: rgba(60, 60, 67, 0.73);
-  --label-3: rgba(60, 60, 67, 0.52);
-  --placeholder: rgba(60, 60, 67, 0.76);
-  --separator: rgba(60, 60, 67, 0.2);
-  --separator-strong: rgba(60, 60, 67, 0.34);
+  --label: #17191c;
+  --label-2: #4b525c;
+  --label-3: #6c737d;
+  --placeholder: #5a616b;
+  --separator: rgba(23, 25, 28, 0.12);
+  --separator-strong: rgba(23, 25, 28, 0.24);
 
   /* Fills & controls */
-  --fill: rgba(120, 120, 128, 0.14);
-  --fill-2: rgba(120, 120, 128, 0.08);
+  --fill: rgba(23, 25, 28, 0.08);
+  --fill-2: rgba(23, 25, 28, 0.04);
 
-  /* Clinical brand accent — Deep Clinical Teal */
-  --accent: #0a6a72;
-  --accent-fill: #0a6a72;        /* Prominent button bg w/ #fff text (>= 4.5:1) */
-  --accent-fill-hover: #08565d;
-  --accent-text: #085a61;        /* Link & accent text on light cells (>= 4.5:1) */
-  --accent-soft: rgba(10, 106, 114, 0.1);
+  /* Academic Slate Navy accent */
+  --accent: #1d3557;
+  --accent-fill: #1d3557;        /* Prominent button bg w/ #fff text (>= 4.5:1) */
+  --accent-fill-hover: #14263f;
+  --accent-text: #1d3557;        /* Link & accent text on light surfaces (>= 4.5:1) */
+  --accent-soft: rgba(29, 53, 87, 0.08);
 
   /* Subtle elevation */
-  --card-border: rgba(60, 60, 67, 0.12);
+  --card-border: rgba(23, 25, 28, 0.12);
   --card-shadow: none;
 
   /* Radii */
@@ -85,29 +85,29 @@
 /* Automatic Dark Mode (prefers-color-scheme) */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #000000;
-    --bg-2: #1c1c1e;
-    --bg-grouped: #000000;
-    --bg-cell: #1c1c1e;
-    --bg-elevated: #2c2c2e;
+    --bg: #111315;
+    --bg-2: #181b1f;
+    --bg-grouped: #111315;
+    --bg-cell: #181b1f;
+    --bg-elevated: #22262b;
 
-    --label: #ffffff;
-    --label-2: rgba(235, 235, 245, 0.68);
-    --label-3: rgba(235, 235, 245, 0.48);
-    --placeholder: rgba(235, 235, 245, 0.65);
-    --separator: rgba(84, 84, 88, 0.55);
-    --separator-strong: rgba(110, 110, 118, 0.72);
+    --label: #f3f2ee;
+    --label-2: #b4b9c1;
+    --label-3: #8a9099;
+    --placeholder: #9ba1aa;
+    --separator: rgba(243, 242, 238, 0.14);
+    --separator-strong: rgba(243, 242, 238, 0.28);
 
-    --fill: rgba(120, 120, 128, 0.28);
-    --fill-2: rgba(120, 120, 128, 0.18);
+    --fill: rgba(243, 242, 238, 0.1);
+    --fill-2: rgba(243, 242, 238, 0.05);
 
-    --accent: #4dd0da;
-    --accent-fill: #0d7a83;       /* Prominent button bg w/ #fff text (>= 4.5:1) */
-    --accent-fill-hover: #108f99;
-    --accent-text: #56d4de;       /* Link & accent text on dark cells (>= 4.5:1) */
-    --accent-soft: rgba(77, 208, 218, 0.16);
+    --accent: #8ab4e8;
+    --accent-fill: #274775;       /* Prominent button bg w/ #fff text (>= 4.5:1) */
+    --accent-fill-hover: #325992;
+    --accent-text: #9bc0ee;       /* Link & accent text on dark surfaces (>= 4.5:1) */
+    --accent-soft: rgba(138, 180, 232, 0.14);
 
-    --card-border: rgba(255, 255, 255, 0.1);
+    --card-border: rgba(243, 242, 238, 0.12);
     --card-shadow: none;
   }
 }
@@ -115,17 +115,17 @@
 /* Accessibility: Increase Contrast */
 @media (prefers-contrast: more) {
   :root {
-    --label-2: #1c1c1e;
+    --label-2: #17191c;
     --separator: rgba(0, 0, 0, 0.45);
     --card-border: rgba(0, 0, 0, 0.35);
-    --accent-text: #064449;
+    --accent-text: #102036;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --label-2: #f2f2f7;
+      --label-2: #f3f2ee;
       --separator: rgba(255, 255, 255, 0.45);
       --card-border: rgba(255, 255, 255, 0.35);
-      --accent-text: #7ee8f0;
+      --accent-text: #bdd8f7;
     }
   }
 }

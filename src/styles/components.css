@@ -627,15 +627,12 @@ ul, ol {
   transform: translateY(-2px);
 }
 
-.icon-badge {
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-sm);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent-soft);
-  color: var(--accent-text);
+.grouped-row__index {
+  font-family: var(--font-mono);
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  color: var(--label-3);
+  padding-top: 3px;
   flex-shrink: 0;
 }
 

@@ -103,17 +103,14 @@ export const en: SiteDictionary = {
       "My practice is built on interdisciplinary collaboration, transparent communication with families, and ongoing engagement with advances in pediatric oncology.",
     pillars: [
       {
-        icon: "shield",
         title: "Ethics & Scientific Rigor",
         text: "Clinical decisions grounded in international guidelines and up-to-date institutional protocols.",
       },
       {
-        icon: "users",
         title: "Multidisciplinary Approach",
         text: "Coordinated work with pediatric surgery, radiation oncology, pathology, psychology, and social work for holistic care.",
       },
       {
-        icon: "heart",
         title: "Empathetic Communication",
         text: "Close guidance for families with clear, honest, and compassionate information at every stage of care.",
       },
@@ -207,17 +204,14 @@ export const en: SiteDictionary = {
       "Advanced English proficiency (C1) supports clear communication with international families and enables active participation in international medical congresses, forums, and collaborative networks.",
     competencies: [
       {
-        icon: "globe",
         title: "English — C1 Proficiency",
         text: "Certified by the University of Guadalajara. Advanced proficiency for scientific literature, clinical communication, and international medical conferences.",
       },
       {
-        icon: "book",
         title: "Spanish — Native Speaker",
         text: "Clear, empathetic communication with patients, families, and colleagues across clinical and academic settings.",
       },
       {
-        icon: "shield",
         title: "Active Board Certification",
         text: "Certification by the Mexican Board of Certification in Pediatrics A.C. validates ongoing clinical competence through 2028.",
       },
@@ -274,27 +268,22 @@ export const en: SiteDictionary = {
       "This portal facilitates professional communication between physicians and Dr. Santos Márquez for academic collaboration or clinical liaison. Public appointment booking and emergency care are not provided through this site.",
     items: [
       {
-        icon: "building",
         label: "Institutional Practice",
         value: "Mexican Social Security Institute (IMSS) — Public Sector",
       },
       {
-        icon: "briefcase",
         label: "Private Consultation",
         value: "Available by prior institutional coordination",
       },
       {
-        icon: "globe",
         label: "Languages",
         value: "Spanish (Native) · English (C1, University of Guadalajara)",
       },
       {
-        icon: "file",
         label: "SEP Professional Licenses",
         value: "General: 12063971 · Specialty: 14615369 · Subspecialty: 15015027",
       },
       {
-        icon: "shield",
         label: "Active Board Certification",
         value: "Mexican Board of Certification in Pediatrics A.C. (2023 – 2028)",
       },

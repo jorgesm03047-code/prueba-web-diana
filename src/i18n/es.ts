@@ -103,17 +103,14 @@ export const es: SiteDictionary = {
       "Mi práctica se fundamenta en la colaboración interdisciplinaria, la comunicación transparente con las familias y la actualización continua en los avances de la oncología pediátrica.",
     pillars: [
       {
-        icon: "shield",
         title: "Ética y Rigor Científico",
         text: "Decisiones clínicas sustentadas en guías internacionales y protocolos institucionales de vanguardia.",
       },
       {
-        icon: "users",
         title: "Abordaje Multidisciplinario",
         text: "Trabajo coordinado con cirugía, radioterapia, patología, psicología y trabajo social para una atención integral.",
       },
       {
-        icon: "heart",
         title: "Comunicación Empática",
         text: "Acompañamiento cercano a las familias, con información clara, honesta y compasiva en cada etapa del proceso.",
       },
@@ -207,17 +204,14 @@ export const es: SiteDictionary = {
       "El dominio del idioma inglés a nivel avanzado (C1) facilita una comunicación fluida y efectiva con pacientes internacionales y permite la participación constante en foros, congresos y redes de colaboración médica a nivel internacional.",
     competencies: [
       {
-        icon: "globe",
         title: "Inglés — Nivel C1",
         text: "Certificado por la Universidad de Guadalajara. Competencia avanzada para lectura científica, comunicación clínica y participación en congresos internacionales.",
       },
       {
-        icon: "book",
         title: "Español — Lengua Nativa",
         text: "Comunicación precisa y empática con pacientes, familias y colegas en el contexto clínico y académico mexicano.",
       },
       {
-        icon: "shield",
         title: "Certificación Vigente del Consejo",
         text: "La Certificación por el Consejo Mexicano de Certificación en Pediatría A.C. garantiza la actualización y competencia profesional con vigencia hasta 2028.",
       },
@@ -274,27 +268,22 @@ export const es: SiteDictionary = {
       "Este portal facilita el enlace profesional entre médicos y la Dra. Santos Márquez para fines de colaboración académica o enlace clínico. No se agendan citas masivas ni se ofrece un servicio de urgencias a través de este medio.",
     items: [
       {
-        icon: "building",
         label: "Práctica Institucional",
         value: "Instituto Mexicano del Seguro Social (IMSS) — Sector Público",
       },
       {
-        icon: "briefcase",
         label: "Consulta Privada",
         value: "Disponible previa coordinación institucional",
       },
       {
-        icon: "globe",
         label: "Idiomas de Atención",
         value: "Español (Nativo) · Inglés (C1, Universidad de Guadalajara)",
       },
       {
-        icon: "file",
         label: "Cédulas Profesionales SEP",
         value: "General: 12063971 · Especialidad: 14615369 · Subespecialidad: 15015027",
       },
       {
-        icon: "shield",
         label: "Certificación Vigente",
         value: "Consejo Mexicano de Certificación en Pediatría A.C. (2023 – 2028)",
       },

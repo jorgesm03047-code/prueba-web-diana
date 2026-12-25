@@ -67,7 +67,6 @@ export interface SiteDictionary {
     philosophyP1: string;
     philosophyP2: string;
     pillars: Array<{
-      icon: "shield" | "users" | "heart";
       title: string;
       text: string;
     }>;
@@ -108,7 +107,6 @@ export interface SiteDictionary {
     languagesP1: string;
     languagesP2: string;
     competencies: Array<{
-      icon: "globe" | "book" | "shield";
       title: string;
       text: string;
     }>;
@@ -144,7 +142,6 @@ export interface SiteDictionary {
     infoTitle: string;
     infoIntro: string;
     items: Array<{
-      icon: "building" | "briefcase" | "globe" | "file" | "shield";
       label: string;
       value: string;
     }>;

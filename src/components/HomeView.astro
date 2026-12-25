@@ -79,19 +79,6 @@ const h = dict.home;
     <div class="cards-grid-2">
       {h.previewCards.map((card) => (
         <a href={getRoute(dict.locale, card.key)} class="nav-card">
-          <div class="icon-badge">
-            {card.key === "background" ? (
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                <path d="M6 12v5c0 1.2 2.7 3 6 3s6-1.8 6-3v-5" />
-              </svg>
-            ) : (
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-              </svg>
-            )}
-          </div>
           <h3 class="nav-card__title">{card.title}</h3>
           <p class="nav-card__text">{card.text}</p>
           <span class="nav-card__cta">
@@ -119,28 +106,11 @@ const h = dict.home;
       </div>
 
       <div class="grouped-list">
-        {h.pillars.map((pillar) => (
+        {h.pillars.map((pillar, index) => (
           <div class="grouped-row">
-            <div class="icon-badge">
-              {pillar.icon === "shield" && (
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
-              )}
-              {pillar.icon === "users" && (
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                </svg>
-              )}
-              {pillar.icon === "heart" && (
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-                </svg>
-              )}
-            </div>
+            <span class="grouped-row__index" aria-hidden="true">
+              {String(index + 1).padStart(2, "0")}
+            </span>
             <div class="grouped-row__content">
               <h3 class="grouped-row__title">{pillar.title}</h3>
               <p class="grouped-row__desc">{pillar.text}</p>

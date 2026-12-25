@@ -1006,10 +1006,71 @@ ul, ol {
   }
 }
 
+/* ---------- Page View Transitions ---------- */
+@view-transition {
+  navigation: auto;
+}
+
+@keyframes page-fade-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+::view-transition-group(root),
+::view-transition-group(site-header),
+::view-transition-group(page-main),
+::view-transition-group(site-footer),
+::view-transition-old(root),
+::view-transition-new(root),
+::view-transition-old(site-header),
+::view-transition-new(site-header),
+::view-transition-old(site-footer),
+::view-transition-new(site-footer) {
+  animation: none;
+}
+
+::view-transition-group(site-header) {
+  z-index: 100;
+}
+
+::view-transition-old(page-main),
+::view-transition-new(page-main) {
+  height: auto;
+}
+
+::view-transition-old(page-main) {
+  animation: 130ms cubic-bezier(0.4, 0, 1, 1) both page-fade-out;
+}
+
+::view-transition-new(page-main) {
+  animation: 220ms cubic-bezier(0.22, 1, 0.36, 1) 40ms both page-fade-in;
+}
+
 /* ---------- Reduced Motion (accessibility.md) ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
   *,
   *::before,

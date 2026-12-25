@@ -21,7 +21,7 @@ const navItems: Array<{ key: Exclude<PageKey, "notFound">; label: string }> = [
 ];
 ---
 
-<header class="site-header">
+<header class="site-header" transition:name="site-header" transition:animate="none">
   <nav class="nav-bar" aria-label={dict.nav.ariaLabel}>
     <a href={homeHref} class="nav-brand">
       <span class="nav-brand__name">{dict.doctorName}</span>

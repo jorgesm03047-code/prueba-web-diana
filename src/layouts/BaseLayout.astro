@@ -1,4 +1,5 @@
 ---
+import { ClientRouter } from "astro:transitions";
 import "../styles/tokens.css";
 import "../styles/components.css";
 import NavBar from "../components/NavBar.astro";
@@ -35,17 +36,18 @@ const disclaimer =
     <link rel="alternate" hreflang="es" href={esHref} />
     <link rel="alternate" hreflang="en" href={enHref} />
     <link rel="alternate" hreflang="x-default" href={esHref} />
+    <ClientRouter />
   </head>
   <body>
     <a class="skip-link" href="#main-content">{dict.skipToContent}</a>
 
     <NavBar dict={dict} page={page} alternateHref={alternateHref} />
 
-    <main id="main-content" class="page-main">
+    <main id="main-content" class="page-main" transition:name="page-main">
       <slot />
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer" transition:name="site-footer" transition:animate="none">
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">

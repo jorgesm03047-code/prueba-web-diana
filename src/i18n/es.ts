@@ -59,14 +59,17 @@ export const es: SiteDictionary = {
   },
   home: {
     kicker: "Pediatra & Oncóloga Pediátrica",
-    subtitleBeforeBuap:
-      "Atención pediátrica especializada enfocada en el cuidado integral, diagnóstico oportuno y tratamiento del cáncer en niños y adolescentes. Formada en la ",
-    buap: "BUAP",
-    subtitleBetweenBuapCmno: ", el ",
-    cmno: "Centro Médico Nacional de Occidente (IMSS)",
-    subtitleBetweenCmnoUdg: " y la ",
-    udg: "Universidad de Guadalajara",
-    subtitleAfterUdg: ".",
+    subtitleParts: [
+      {
+        text: "Atención pediátrica especializada enfocada en el cuidado integral, diagnóstico oportuno y tratamiento del cáncer en niños y adolescentes. Formada en la ",
+      },
+      { text: "BUAP", strong: true },
+      { text: ", el " },
+      { text: "Centro Médico Nacional de Occidente (IMSS)", strong: true },
+      { text: " y la " },
+      { text: "Universidad de Guadalajara", strong: true },
+      { text: "." },
+    ],
     portraitAlt: "Dra. Diana Santos Márquez — Pediatra y Oncóloga Pediátrica",
     primaryCta: "Contacto profesional",
     secondaryCta: "Trayectoria académica",

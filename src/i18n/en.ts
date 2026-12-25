@@ -59,14 +59,17 @@ export const en: SiteDictionary = {
   },
   home: {
     kicker: "Pediatrician & Pediatric Oncologist",
-    subtitleBeforeBuap:
-      "Specialized pediatric care focused on comprehensive management, timely diagnosis, and treatment of cancer in children and adolescents. Trained at ",
-    buap: "BUAP",
-    subtitleBetweenBuapCmno: ", the ",
-    cmno: "Western National Medical Center (CMNO · IMSS)",
-    subtitleBetweenCmnoUdg: ", and the ",
-    udg: "University of Guadalajara",
-    subtitleAfterUdg: ".",
+    subtitleParts: [
+      {
+        text: "Specialized pediatric care focused on comprehensive management, timely diagnosis, and treatment of cancer in children and adolescents. Trained at ",
+      },
+      { text: "BUAP", strong: true },
+      { text: ", the " },
+      { text: "Western National Medical Center (CMNO · IMSS)", strong: true },
+      { text: ", and the " },
+      { text: "University of Guadalajara", strong: true },
+      { text: "." },
+    ],
     portraitAlt: "Dr. Diana Santos Márquez — Pediatrician and Pediatric Oncologist",
     primaryCta: "Professional contact",
     secondaryCta: "Academic background",

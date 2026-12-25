@@ -40,7 +40,7 @@ a {
   text-decoration: none;
 }
 
-h1, h2, h3, h4, p, ul, ol {
+h1, h2, h3, h4, p, ul, ol, dl, dd {
   margin: 0;
 }
 
@@ -809,7 +809,17 @@ ul, ol {
   font-weight: 600;
 }
 
+.pub-card__actions {
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
 /* ---------- Contact Layout & Legal ---------- */
+.contact-intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -908,6 +918,11 @@ ul, ol {
   color: var(--accent-text);
 }
 
+.notfound-actions {
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--separator);
@@ -925,6 +940,30 @@ ul, ol {
   .footer-grid {
     grid-template-columns: 1.4fr 1fr 1fr;
   }
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-brand__name {
+  font-size: var(--text-headline);
+  color: var(--label);
+}
+
+.footer-brand__role {
+  font-size: var(--text-footnote);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.footer-brand__bio {
+  font-size: var(--text-subhead);
+  color: var(--label-2);
+  max-width: 38ch;
+  line-height: 1.55;
 }
 
 .footer-title {

@@ -1,6 +1,7 @@
 ---
 import type { SiteDictionary } from "../i18n/types";
 import { getRoute } from "../i18n/routes";
+import ExternalLinkIcon from "./ExternalLinkIcon.astro";
 
 interface Props {
   dict: SiteDictionary;
@@ -25,8 +26,8 @@ const c = dict.contact;
     <div class="contact-grid">
       <!-- Liaison Info -->
       <div class="prose-stack">
-        <div>
-          <h2 class="section-heading" style="margin-bottom: var(--space-2);">{c.infoTitle}</h2>
+        <div class="contact-intro">
+          <h2 class="section-heading">{c.infoTitle}</h2>
           <p class="lead">{c.infoIntro}</p>
         </div>
 
@@ -35,7 +36,7 @@ const c = dict.contact;
             <div class="grouped-row">
               <div class="grouped-row__content">
                 <dt class="grouped-row__label">{item.label}</dt>
-                <dd class="grouped-row__title" style="margin: 0;">{item.value}</dd>
+                <dd class="grouped-row__title">{item.value}</dd>
               </div>
             </div>
           ))}
@@ -58,11 +59,7 @@ const c = dict.contact;
           class="btn btn--linkedin"
         >
           {c.linkedinCta}
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-            <polyline points="15 3 21 3 21 9" />
-            <line x1="10" y1="14" x2="21" y2="3" />
-          </svg>
+          <ExternalLinkIcon size={16} />
         </a>
       </aside>
     </div>

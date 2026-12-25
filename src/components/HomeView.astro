@@ -22,7 +22,9 @@ const h = dict.home;
         </div>
 
         <p class="hero-subtitle">
-          {h.subtitleBeforeBuap}<strong>{h.buap}</strong>{h.subtitleBetweenBuapCmno}<strong>{h.cmno}</strong>{h.subtitleBetweenCmnoUdg}<strong>{h.udg}</strong>{h.subtitleAfterUdg}
+          {h.subtitleParts.map((part) =>
+            part.strong ? <strong>{part.text}</strong> : part.text
+          )}
         </p>
 
         <div class="btn-group">

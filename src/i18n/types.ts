@@ -41,13 +41,7 @@ export interface SiteDictionary {
   };
   home: {
     kicker: string;
-    subtitleBeforeBuap: string;
-    buap: string;
-    subtitleBetweenBuapCmno: string;
-    cmno: string;
-    subtitleBetweenCmnoUdg: string;
-    udg: string;
-    subtitleAfterUdg: string;
+    subtitleParts: Array<{ text: string; strong?: boolean }>;
     portraitAlt: string;
     primaryCta: string;
     secondaryCta: string;

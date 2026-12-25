@@ -56,30 +56,6 @@ const h = dict.home;
     <CredentialDossier dict={dict} />
   </section>
 
-  <!-- Portal Sections Preview -->
-  <section class="section">
-    <div class="section-header">
-      <h2 class="section-heading">{h.portalTitle}</h2>
-      <p class="lead">{h.portalDesc}</p>
-    </div>
-
-    <div class="cards-grid-2">
-      {h.previewCards.map((card) => (
-        <a href={getRoute(dict.locale, card.key)} class="nav-card">
-          <h3 class="nav-card__title">{card.title}</h3>
-          <p class="nav-card__text">{card.text}</p>
-          <span class="nav-card__cta">
-            {card.cta}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12" />
-              <polyline points="12 5 19 12 12 19" />
-            </svg>
-          </span>
-        </a>
-      ))}
-    </div>
-  </section>
-
   <!-- Care Philosophy -->
   <section class="section">
     <div class="split-grid">
@@ -102,23 +78,6 @@ const h = dict.home;
           </div>
         ))}
       </div>
-    </div>
-  </section>
-
-  <!-- CTA Banner -->
-  <section class="section">
-    <div class="cta-card">
-      <div class="cta-card__copy">
-        <h2 class="section-heading">{h.ctaTitle}</h2>
-        <p class="lead">{h.ctaText}</p>
-      </div>
-      <a href={getRoute(dict.locale, "contact")} class="btn btn--prominent">
-        {h.ctaButton}
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="5" y1="12" x2="19" y2="12" />
-          <polyline points="12 5 19 12 12 19" />
-        </svg>
-      </a>
     </div>
   </section>
 </div>

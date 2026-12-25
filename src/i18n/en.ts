@@ -70,23 +70,6 @@ export const en: SiteDictionary = {
     portraitAlt: "Dr. Diana Santos Márquez — Pediatrician and Pediatric Oncologist",
     primaryCta: "Professional contact",
     secondaryCta: "Academic background",
-    portalTitle: "A Comprehensive Professional Portal",
-    portalDesc:
-      "From academic training to peer-reviewed scientific publications, every section is designed to provide trustworthy information for medical colleagues and families.",
-    previewCards: [
-      {
-        key: "background",
-        title: "Academic Background",
-        text: "Over a decade of continuous medical training: from her M.D. degree at BUAP to her Pediatric Oncology subspecialty at CMNO-IMSS, endorsed by the University of Guadalajara.",
-        cta: "View Full Background",
-      },
-      {
-        key: "publications",
-        title: "Scientific Publications",
-        text: "Direct access to research papers, medical articles, and clinical case reports published in indexed journals.",
-        cta: "View Publications",
-      },
-    ],
     philosophyTitle: "Clinical approach",
     philosophyP1:
       "Caring for a child with cancer requires clinical rigor, sound ethical judgment, and close support for the family. Every diagnosis calls for an individualized plan grounded in current evidence.",
@@ -106,10 +89,6 @@ export const en: SiteDictionary = {
         text: "Close guidance for families with clear, honest, and compassionate information at every stage of care.",
       },
     ],
-    ctaTitle: "Collaboration & Academic Projects",
-    ctaText:
-      "A space dedicated exclusively to scientific outreach, clinical research, and academic collaboration in pediatric oncology.",
-    ctaButton: "Professional Contact",
   },
   background: {
     breadcrumbCurrent: "Academic Background",

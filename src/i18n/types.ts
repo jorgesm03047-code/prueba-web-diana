@@ -51,14 +51,6 @@ export interface SiteDictionary {
     portraitAlt: string;
     primaryCta: string;
     secondaryCta: string;
-    portalTitle: string;
-    portalDesc: string;
-    previewCards: Array<{
-      key: "background" | "publications";
-      title: string;
-      text: string;
-      cta: string;
-    }>;
     philosophyTitle: string;
     philosophyP1: string;
     philosophyP2: string;
@@ -66,9 +58,6 @@ export interface SiteDictionary {
       title: string;
       text: string;
     }>;
-    ctaTitle: string;
-    ctaText: string;
-    ctaButton: string;
   };
   background: {
     breadcrumbCurrent: string;

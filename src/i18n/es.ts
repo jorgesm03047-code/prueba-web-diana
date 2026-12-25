@@ -70,23 +70,6 @@ export const es: SiteDictionary = {
     portraitAlt: "Dra. Diana Santos Márquez — Pediatra y Oncóloga Pediátrica",
     primaryCta: "Contacto profesional",
     secondaryCta: "Trayectoria académica",
-    portalTitle: "Un Portal Profesional Integral",
-    portalDesc:
-      "Desde la trayectoria académica hasta las publicaciones científicas, cada sección ha sido diseñada para brindar información confiable a colegas médicos y a padres de familia.",
-    previewCards: [
-      {
-        key: "background",
-        title: "Trayectoria Académica",
-        text: "Más de una década de formación continua: desde la licenciatura en la BUAP hasta la subespecialidad en Oncología Pediátrica en el CMNO, con aval de la Universidad de Guadalajara.",
-        cta: "Ver trayectoria completa",
-      },
-      {
-        key: "publications",
-        title: "Publicaciones Científicas",
-        text: "Acceso a los trabajos de investigación, artículos médicos y reportes de casos clínicos publicados en revistas indexadas.",
-        cta: "Ver publicaciones",
-      },
-    ],
     philosophyTitle: "Enfoque clínico",
     philosophyP1:
       "El cuidado de un niño con cáncer exige rigor clínico, criterio ético y un acompañamiento cercano a su familia. Cada diagnóstico requiere una valoración individualizada y sustentada en la evidencia vigente.",
@@ -106,10 +89,6 @@ export const es: SiteDictionary = {
         text: "Acompañamiento cercano a las familias, con información clara, honesta y compasiva en cada etapa del proceso.",
       },
     ],
-    ctaTitle: "Colaboración y Proyectos",
-    ctaText:
-      "Un espacio dedicado exclusivamente a la divulgación, investigación y colaboración académica en el ámbito de la oncología pediátrica.",
-    ctaButton: "Contactar Profesionalmente",
   },
   background: {
     breadcrumbCurrent: "Trayectoria Académica",

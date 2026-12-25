@@ -21,7 +21,7 @@ body {
   font-size: var(--text-body);
   line-height: 1.5;
   color: var(--label);
-  background-color: var(--bg-grouped);
+  background-color: var(--bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   min-height: 100dvh;
@@ -361,9 +361,13 @@ ul, ol {
   padding-block: var(--space-8);
 }
 
+.section + .section {
+  border-top: 1px solid var(--separator);
+}
+
 @media (min-width: 900px) {
   .section {
-    padding-block: var(--space-10);
+    padding-block: var(--space-12);
   }
 }
 
@@ -377,12 +381,11 @@ ul, ol {
   margin-top: var(--space-2);
 }
 
-/* ---------- Surface Card (Content Layer — opaque, never glass) ---------- */
+/* ---------- Subtle Surface (reserved for callout/aside blocks) ---------- */
 .surface-card {
-  background: var(--bg-cell);
+  background: var(--bg-2);
   border: 1px solid var(--card-border);
   border-radius: var(--radius-lg);
-  box-shadow: var(--card-shadow);
   padding: var(--space-6);
 }
 
@@ -425,11 +428,6 @@ ul, ol {
 }
 
 .portrait-frame {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-2);
-  box-shadow: var(--card-shadow);
   max-width: 340px;
   width: 100%;
   margin-inline: auto;
@@ -441,6 +439,7 @@ ul, ol {
   object-fit: cover;
   object-position: center top;
   border-radius: var(--radius-md);
+  border: 1px solid var(--card-border);
 }
 
 /* ---------- Signature Element: Verified Clinical Dossier ---------- */
@@ -686,22 +685,15 @@ ul, ol {
 }
 
 .grouped-list {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
+  border-top: 1px solid var(--separator);
 }
 
 .grouped-row {
   display: flex;
   align-items: flex-start;
   gap: var(--space-4);
-  padding: var(--space-5) var(--space-5);
+  padding-block: var(--space-5);
   border-bottom: 1px solid var(--separator);
-}
-
-.grouped-row:last-child {
-  border-bottom: none;
 }
 
 .grouped-row__content {
@@ -792,17 +784,15 @@ ul, ol {
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  border-top: 1px solid var(--separator);
 }
 
 .timeline-card {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--separator);
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--space-3);
 }
 
 .timeline-card__top {
@@ -880,10 +870,8 @@ ul, ol {
 }
 
 .institution-card {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
+  border-top: 1px solid var(--separator);
+  padding-top: var(--space-5);
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
@@ -930,13 +918,9 @@ ul, ol {
 
 /* ---------- SEP Verification Showcase ---------- */
 .sep-card {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-5);
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: var(--space-5);
 }
 
@@ -947,12 +931,10 @@ ul, ol {
   border: 1px solid var(--separator);
 }
 
-/* ---------- Publications Cards ---------- */
+/* ---------- Publications ---------- */
 .pub-card {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
+  border-top: 1px solid var(--separator);
+  padding-top: var(--space-5);
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
@@ -1014,14 +996,14 @@ ul, ol {
 }
 
 .linkedin-card {
-  background: var(--bg-cell);
+  background: var(--bg-2);
   border: 1px solid var(--card-border);
   border-radius: var(--radius-lg);
   padding: var(--space-6);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
   gap: var(--space-4);
 }
 
@@ -1037,23 +1019,22 @@ ul, ol {
 }
 
 .legal-grid {
-  margin-top: var(--space-8);
+  margin-top: var(--space-10);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--separator);
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-4);
+  gap: var(--space-6);
 }
 
 @media (min-width: 760px) {
   .legal-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
   }
 }
 
 .legal-card {
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-5);
   display: flex;
   flex-direction: column;
   gap: var(--space-2);

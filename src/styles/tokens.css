@@ -40,10 +40,10 @@
   --card-border: rgba(60, 60, 67, 0.12);
   --card-shadow: none;
 
-  /* Radii (concentric nesting: 22px outer / 14px inner / 10px controls) */
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 22px;
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
   --radius-pill: 999px;
 
   /* Spacing scale (4px base) */

@@ -51,8 +51,6 @@ export interface SiteDictionary {
     portraitAlt: string;
     primaryCta: string;
     secondaryCta: string;
-    statsAria: string;
-    stats: Array<{ value: string; label: string }>;
     portalKicker: string;
     portalTitle: string;
     portalDesc: string;

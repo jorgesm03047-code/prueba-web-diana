@@ -52,20 +52,8 @@ const h = dict.home;
       </div>
     </div>
 
-    <!-- Signature Element: Verified Clinical Dossier -->
+    <!-- Credentials Summary -->
     <CredentialDossier dict={dict} />
-  </section>
-
-  <!-- Key Metrics Strip -->
-  <section class="section" aria-label={h.statsAria}>
-    <div class="metrics-strip">
-      {h.stats.map((stat) => (
-        <div class="metric-cell">
-          <span class="metric-cell__value">{stat.value}</span>
-          <span class="metric-cell__label">{stat.label}</span>
-        </div>
-      ))}
-    </div>
   </section>
 
   <!-- Portal Sections Preview -->

@@ -537,66 +537,6 @@ ul, ol {
   color: var(--label-2);
 }
 
-/* ---------- Metrics Strip (Grouped Cell) ---------- */
-.metrics-strip {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-
-@media (min-width: 760px) {
-  .metrics-strip {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-.metric-cell {
-  padding: var(--space-5);
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  border-bottom: 1px solid var(--separator);
-  border-right: 1px solid var(--separator);
-}
-
-.metric-cell:nth-child(2n) {
-  border-right: none;
-}
-
-.metric-cell:nth-last-child(-n+2) {
-  border-bottom: none;
-}
-
-@media (min-width: 760px) {
-  .metric-cell {
-    border-bottom: none;
-    border-right: 1px solid var(--separator);
-  }
-  .metric-cell:nth-child(2n) {
-    border-right: 1px solid var(--separator);
-  }
-  .metric-cell:last-child {
-    border-right: none;
-  }
-}
-
-.metric-cell__value {
-  font-size: var(--text-title-1);
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  color: var(--label);
-  font-variant-numeric: tabular-nums;
-}
-
-.metric-cell__label {
-  font-size: var(--text-footnote);
-  color: var(--label-2);
-  line-height: 1.35;
-}
-
 /* ---------- Portal Preview Cards (2-col grid) ---------- */
 .cards-grid-2 {
   display: grid;

@@ -70,13 +70,6 @@ export const en: SiteDictionary = {
     portraitAlt: "Dr. Diana Santos Márquez — Pediatrician and Pediatric Oncologist",
     primaryCta: "Professional Contact",
     secondaryCta: "Explore Background",
-    statsAria: "Key credentials overview",
-    stats: [
-      { value: "13+", label: "Years of medical training" },
-      { value: "3", label: "National reference institutions" },
-      { value: "3", label: "SEP professional licenses" },
-      { value: "5 yrs", label: "Active board certification" },
-    ],
     portalKicker: "Explore the portal",
     portalTitle: "A Comprehensive Professional Portal",
     portalDesc:

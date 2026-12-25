@@ -70,13 +70,6 @@ export const es: SiteDictionary = {
     portraitAlt: "Dra. Diana Santos Márquez — Pediatra y Oncóloga Pediátrica",
     primaryCta: "Contactar Profesionalmente",
     secondaryCta: "Ver Trayectoria",
-    statsAria: "Cifras destacadas",
-    stats: [
-      { value: "13+", label: "Años de formación médica" },
-      { value: "3", label: "Instituciones de referencia" },
-      { value: "3", label: "Cédulas profesionales SEP" },
-      { value: "5 años", label: "Certificación del Consejo vigente" },
-    ],
     portalKicker: "Explore el portal",
     portalTitle: "Un Portal Profesional Integral",
     portalDesc:

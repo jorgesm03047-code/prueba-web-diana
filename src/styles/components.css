@@ -442,83 +442,54 @@ ul, ol {
   border: 1px solid var(--card-border);
 }
 
-/* ---------- Signature Element: Verified Clinical Dossier ---------- */
+/* ---------- Credentials Ledger ---------- */
 .dossier {
-  margin-top: var(--space-6);
-  background: var(--bg-cell);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--card-shadow);
-  overflow: hidden;
+  margin-top: var(--space-10);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--separator);
+  border-bottom: 1px solid var(--separator);
 }
 
 .dossier__header {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
-  gap: var(--space-3);
-  padding: var(--space-4) var(--space-6);
-  border-bottom: 1px solid var(--separator);
-}
-
-.dossier__title-group {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-2) var(--space-4);
+  margin-bottom: var(--space-5);
 }
 
 .dossier__title {
   font-size: var(--text-footnote);
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   color: var(--label-2);
 }
 
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  background: var(--status-verified-bg);
-  color: var(--status-verified);
+.dossier__board {
   font-size: var(--text-footnote);
-  font-weight: 600;
+  color: var(--label-2);
 }
 
 .dossier__grid {
+  margin: 0;
   display: grid;
   grid-template-columns: 1fr;
+  gap: var(--space-5);
 }
 
 @media (min-width: 640px) {
   .dossier__grid {
     grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
   }
 }
 
 .dossier__cell {
-  padding: var(--space-4) var(--space-6);
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  border-bottom: 1px solid var(--separator);
-}
-
-.dossier__cell:last-child {
-  border-bottom: none;
-}
-
-@media (min-width: 640px) {
-  .dossier__cell {
-    border-bottom: none;
-    border-right: 1px solid var(--separator);
-  }
-  .dossier__cell:last-child {
-    border-right: none;
-  }
+  gap: 2px;
 }
 
 .dossier__label {
@@ -528,12 +499,18 @@ ul, ol {
 }
 
 .dossier__value {
-  font-size: var(--text-title-3);
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-title-2);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
   color: var(--label);
 }
 
 .dossier__meta {
-  font-size: var(--text-caption-1);
+  margin: 0;
+  font-size: var(--text-footnote);
   color: var(--label-2);
 }
 
@@ -741,15 +718,11 @@ ul, ol {
 }
 
 .period-tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 12px;
-  border-radius: var(--radius-pill);
-  background: var(--fill-2);
-  color: var(--label);
   font-size: var(--text-footnote);
   font-weight: 600;
+  color: var(--label-2);
   font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
 }
 
 .timeline-card__title {
@@ -774,22 +747,18 @@ ul, ol {
   font-weight: 600;
 }
 
-.credential-chips {
+.credential-list {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-1);
 }
 
-.credential-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border-radius: var(--radius-sm);
-  background: var(--accent-soft);
-  color: var(--accent-text);
+.credential-list__item {
   font-size: var(--text-footnote);
-  font-weight: 600;
+  font-weight: 500;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
 }
 
 /* ---------- Institutions Grid ---------- */

@@ -32,10 +32,6 @@
   --accent-text: #085a61;        /* Link & accent text on light cells (>= 4.5:1) */
   --accent-soft: rgba(10, 106, 114, 0.1);
 
-  /* Status signal — Verified certification (always paired with text + icon) */
-  --status-verified: #1b6e36;
-  --status-verified-bg: rgba(27, 110, 54, 0.1);
-
   /* Subtle elevation */
   --card-border: rgba(60, 60, 67, 0.12);
   --card-shadow: none;
@@ -110,9 +106,6 @@
     --accent-fill-hover: #108f99;
     --accent-text: #56d4de;       /* Link & accent text on dark cells (>= 4.5:1) */
     --accent-soft: rgba(77, 208, 218, 0.16);
-
-    --status-verified: #30d158;
-    --status-verified-bg: rgba(48, 209, 88, 0.16);
 
     --card-border: rgba(255, 255, 255, 0.1);
     --card-shadow: none;

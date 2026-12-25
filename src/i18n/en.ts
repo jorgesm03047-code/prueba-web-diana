@@ -70,7 +70,6 @@ export const en: SiteDictionary = {
     portraitAlt: "Dr. Diana Santos Márquez — Pediatrician and Pediatric Oncologist",
     primaryCta: "Professional Contact",
     secondaryCta: "Explore Background",
-    portalKicker: "Explore the portal",
     portalTitle: "A Comprehensive Professional Portal",
     portalDesc:
       "From academic training to peer-reviewed scientific publications, every section is designed to provide trustworthy information for medical colleagues and families.",
@@ -88,7 +87,6 @@ export const en: SiteDictionary = {
         cta: "View Publications",
       },
     ],
-    philosophyKicker: "Care Philosophy",
     philosophyTitle: "Commitment to Children's Health",
     philosophyP1:
       "Pediatric medicine — and pediatric oncology in particular — demands not only rigorous clinical expertise, but also deep human sensitivity. Every child is a unique patient who deserves comprehensive, ethical care grounded in the best available evidence.",
@@ -118,7 +116,6 @@ export const en: SiteDictionary = {
     title: "Academic Background & Hospital Training",
     description:
       "Over thirteen years of continuous medical training at national reference institutions, focused on high-complexity pediatric care and childhood oncology.",
-    timelineKicker: "Training Path",
     timelineTitle: "Chronological Overview",
     timelineDesc:
       "Each stage has served as a foundational step toward an ethical, comprehensive medical practice dedicated to children's health.",
@@ -162,7 +159,6 @@ export const en: SiteDictionary = {
         credentials: ["General Medical License (SEP): 12063971"],
       },
     ],
-    institutionsKicker: "Training Centers",
     institutionsTitle: "National Reference Institutions",
     institutionsDesc:
       "Each of these institutions is nationally recognized for academic excellence and its contribution to advancing medicine in Mexico.",
@@ -189,7 +185,6 @@ export const en: SiteDictionary = {
         text: "Mexico's second-largest public university. Its University Center for Health Sciences (CUCS) is a national benchmark in training medical specialists and subspecialists, with CONACYT-recognized programs and high scientific output.",
       },
     ],
-    languagesKicker: "Additional Qualifications",
     languagesTitle: "Continuing Education & Languages",
     languagesP1:
       "Modern medicine demands ongoing education and direct access to international scientific literature. Dr. Santos Márquez complements her clinical training with advanced language proficiency and continuous updates in pediatric oncology.",
@@ -209,7 +204,6 @@ export const en: SiteDictionary = {
         text: "Certification by the Mexican Board of Certification in Pediatrics A.C. validates ongoing clinical competence through 2028.",
       },
     ],
-    sepKicker: "Transparency & Trust",
     sepTitle: "Official SEP Professional Registry",
     sepDesc:
       "Dr. Santos Márquez's medical degree, specialty, and subspecialty are officially registered and verified by Mexico's Ministry of Public Education (SEP).",
@@ -221,10 +215,7 @@ export const en: SiteDictionary = {
     title: "Scientific Publications",
     description:
       "Peer-reviewed medical articles, clinical research, and scientific outreach published in indexed journals as part of an ongoing commitment to pediatric oncology research.",
-    sectionKicker: "Medical Research",
     sectionTitle: "Published Articles",
-    sectionDesc:
-      "Access research studies and clinical case reports published by Dr. Santos Márquez via Google Scholar / EBSCO.",
     authorsLabel: "Authors",
     journalLabel: "Publication",
     readArticle: "Read Article",

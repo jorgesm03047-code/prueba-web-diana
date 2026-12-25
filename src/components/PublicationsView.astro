@@ -21,13 +21,7 @@ const p = dict.publications;
     <p class="lead page-header__desc">{p.description}</p>
   </header>
 
-  <section class="section">
-    <div class="section-header">
-      <p class="eyebrow">{p.sectionKicker}</p>
-      <h2 class="section-heading">{p.sectionTitle}</h2>
-      <p class="lead">{p.sectionDesc}</p>
-    </div>
-
+  <section class="section" aria-label={p.sectionTitle}>
     <div class="cards-grid-2">
       {p.articles.map((article) => (
         <article class="pub-card">

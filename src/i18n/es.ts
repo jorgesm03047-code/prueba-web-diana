@@ -70,7 +70,6 @@ export const es: SiteDictionary = {
     portraitAlt: "Dra. Diana Santos Márquez — Pediatra y Oncóloga Pediátrica",
     primaryCta: "Contactar Profesionalmente",
     secondaryCta: "Ver Trayectoria",
-    portalKicker: "Explore el portal",
     portalTitle: "Un Portal Profesional Integral",
     portalDesc:
       "Desde la trayectoria académica hasta las publicaciones científicas, cada sección ha sido diseñada para brindar información confiable a colegas médicos y a padres de familia.",
@@ -88,7 +87,6 @@ export const es: SiteDictionary = {
         cta: "Ver publicaciones",
       },
     ],
-    philosophyKicker: "Filosofía de Atención",
     philosophyTitle: "Compromiso con la Salud Infantil",
     philosophyP1:
       "La medicina pediátrica, y en particular la oncología infantil, requiere no sólo un sólido conocimiento clínico, sino también una profunda sensibilidad humana. Cada niño es un paciente único que merece un abordaje integral, ético y basado en la mejor evidencia disponible.",
@@ -118,7 +116,6 @@ export const es: SiteDictionary = {
     title: "Trayectoria Académica y Sedes Hospitalarias",
     description:
       "Más de trece años de formación médica continua en instituciones de referencia nacional, con énfasis en la atención pediátrica de alta complejidad y la oncología infantil.",
-    timelineKicker: "Línea de Formación",
     timelineTitle: "Recorrido Cronológico",
     timelineDesc:
       "Cada etapa ha representado un escalón fundamental en la construcción de una práctica médica integral, ética y comprometida con la salud infantil.",
@@ -162,7 +159,6 @@ export const es: SiteDictionary = {
         credentials: ["Cédula Profesional General: 12063971"],
       },
     ],
-    institutionsKicker: "Sedes de Formación",
     institutionsTitle: "Instituciones de Referencia Nacional",
     institutionsDesc:
       "Cada una de estas instituciones es reconocida a nivel nacional por su excelencia académica y su contribución al avance de la medicina en México.",
@@ -189,7 +185,6 @@ export const es: SiteDictionary = {
         text: "Segunda universidad pública más grande de México, su Centro Universitario de Ciencias de la Salud (CUCS) es referente en la formación de especialistas y subespecialistas médicos, con programas reconocidos por CONACYT y altas tasas de producción científica.",
       },
     ],
-    languagesKicker: "Competencias Complementarias",
     languagesTitle: "Formación Continua e Idiomas",
     languagesP1:
       "La medicina moderna exige una actualización constante y la capacidad de acceder a literatura científica internacional. La Dra. Santos Márquez complementa su formación clínica con competencias lingüísticas y actualización permanente en los avances de la oncología pediátrica.",
@@ -209,7 +204,6 @@ export const es: SiteDictionary = {
         text: "La Certificación por el Consejo Mexicano de Certificación en Pediatría A.C. garantiza la actualización y competencia profesional con vigencia hasta 2028.",
       },
     ],
-    sepKicker: "Transparencia y Confianza",
     sepTitle: "Registro Profesional SEP",
     sepDesc:
       "La formación académica y especialización médica de la Dra. Santos Márquez se encuentra debidamente registrada y avalada por la Secretaría de Educación Pública.",
@@ -221,10 +215,7 @@ export const es: SiteDictionary = {
     title: "Publicaciones Científicas",
     description:
       "Artículos médicos, investigaciones y divulgación científica publicados en revistas indexadas como parte del compromiso con la investigación continua en oncología pediátrica.",
-    sectionKicker: "Investigación Médica",
     sectionTitle: "Artículos Publicados",
-    sectionDesc:
-      "Acceda a los trabajos de investigación y reportes de casos publicados por la Dra. Santos Márquez en Google Scholar / EBSCO.",
     authorsLabel: "Autores",
     journalLabel: "Publicación",
     readArticle: "Leer Artículo",

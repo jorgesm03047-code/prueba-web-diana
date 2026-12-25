@@ -51,7 +51,6 @@ export interface SiteDictionary {
     portraitAlt: string;
     primaryCta: string;
     secondaryCta: string;
-    portalKicker: string;
     portalTitle: string;
     portalDesc: string;
     previewCards: Array<{
@@ -60,7 +59,6 @@ export interface SiteDictionary {
       text: string;
       cta: string;
     }>;
-    philosophyKicker: string;
     philosophyTitle: string;
     philosophyP1: string;
     philosophyP2: string;
@@ -76,7 +74,6 @@ export interface SiteDictionary {
     breadcrumbCurrent: string;
     title: string;
     description: string;
-    timelineKicker: string;
     timelineTitle: string;
     timelineDesc: string;
     timeline: Array<{
@@ -90,7 +87,6 @@ export interface SiteDictionary {
       universityValue: string;
       credentials?: string[];
     }>;
-    institutionsKicker: string;
     institutionsTitle: string;
     institutionsDesc: string;
     institutions: Array<{
@@ -100,7 +96,6 @@ export interface SiteDictionary {
       acronym: string;
       text: string;
     }>;
-    languagesKicker: string;
     languagesTitle: string;
     languagesP1: string;
     languagesP2: string;
@@ -108,7 +103,6 @@ export interface SiteDictionary {
       title: string;
       text: string;
     }>;
-    sepKicker: string;
     sepTitle: string;
     sepDesc: string;
     sepImgAlt: string;
@@ -118,9 +112,7 @@ export interface SiteDictionary {
     breadcrumbCurrent: string;
     title: string;
     description: string;
-    sectionKicker: string;
     sectionTitle: string;
-    sectionDesc: string;
     authorsLabel: string;
     journalLabel: string;
     readArticle: string;

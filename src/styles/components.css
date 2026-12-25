@@ -308,13 +308,11 @@ ul, ol {
 }
 
 /* ---------- Typography Helpers ---------- */
-.eyebrow {
-  font-size: var(--text-footnote);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent-text);
-  margin-bottom: var(--space-2);
+.hero-role {
+  margin-top: var(--space-2);
+  font-size: var(--text-title-3);
+  font-weight: 400;
+  color: var(--label-2);
 }
 
 .display-title {
